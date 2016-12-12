@@ -14,7 +14,7 @@ FRIENDS is a collaborative event planner designed to make group event-planning e
 ### View and post to the contribution list
 * When the contribution tab within event details is loaded, a get request will be sent to the '/itemlist' endpoint, and the appropriate request handler will retreive the contribution list from the db and populate the itemList table.
 * To add an item to the contribution page, fill in the item, the owner, and the cost of the item, and submit the item information.
-** On submission of the form, a post request will be sent to the '/itemList' endpoint, and the appropriate request handler will insert a itemList model into the itemlist table in the db. The item will be associated with the specific event, and upon refresh of the event's event details page, the itemlist table should display the new item.
+* On submission of the form, a post request will be sent to the '/itemList' endpoint, and the appropriate request handler will insert a itemList model into the itemlist table in the db. The item will be associated with the specific event, and upon refresh of the event's event details page, the itemlist table should display the new item.
 ### Add and view reminders
 * When the reminder tab within event details is loaded, a get request will be sent to the '/reminders' endpoint, and the appropriate request handler will retreive the reminder list from the db and populate the reminder table.
 * To add a reminder to the contribution page, fill in the phoneNumber, the msg, and the date of the reminder, and submit the item information.
